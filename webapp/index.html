@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>ManiMagic – Портфолио и Запись</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1 class="title">ManiMagic</h1>
+            <p class="subtitle">Ваш мастер маникюра в один клик</p>
+        </header>
+        <main class="main">
+            <section class="section" id="portfolio-section">
+                <h2 class="section-title">Портфолио</h2>
+                <div class="gallery" id="gallery"></div>
+            </section>
+            <section class="section" id="booking-section">
+                <h2 class="section-title">Записаться</h2>
+                <form id="booking-form" class="booking-form">
+                    <input type="text" id="client-name" placeholder="Ваше имя" required />
+                    <input type="date" id="client-date" required />
+                    <input type="time" id="client-time" required />
+                    <button type="submit" class="btn-primary">Записаться</button>
+                </form>
+            </section>
+            <section class="section" id="loyalty-section">
+                <h2 class="section-title">Лояльность</h2>
+                <div class="loyalty-card" id="loyalty-card">
+                    <p>Накоплено баллов: <span id="points">0</span></p>
+                    <button class="btn-secondary" id="refresh-points">Обновить</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

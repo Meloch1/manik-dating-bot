@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: manimagic
+    env: docker
+    plan: free
+    dockerfilePath: Dockerfile
+    envVars:
+      - key: LOCAL
+        value: "0"
+      - key: WEBAPP_URL
+        value: "https://manimagic.onrender.com"
+      - key: TOKEN
+        value: "YOUR_TELEGRAM_BOT_TOKEN"
+    autoDeploy: true
+    healthCheckPath: "/"
